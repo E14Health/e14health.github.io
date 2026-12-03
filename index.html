@@ -6,6 +6,13 @@
 <meta name="description" content="E14 Health is an independent, early-stage healthtech team exploring AI-assisted ECG analysis to improve cardiac diagnosis. Our team grew out of MIT Hacking Medicine GrandHack 2026.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://e14health.github.io/">
+<script>
+  const cleanUrl = new URL(window.location.href);
+  if (cleanUrl.searchParams.has('utm_source')) {
+    cleanUrl.searchParams.delete('utm_source');
+    window.location.replace(cleanUrl.href);
+  }
+</script>
 <meta name="theme-color" content="#102b3b">
 <meta property="og:title" content="E14 Health | AI-Assisted Cardiac Diagnostics">
 <meta property="og:description" content="E14 Health is an independent, early-stage healthtech team exploring AI-assisted ECG analysis to improve cardiac diagnosis. Our team grew out of MIT Hacking Medicine GrandHack 2026.">
